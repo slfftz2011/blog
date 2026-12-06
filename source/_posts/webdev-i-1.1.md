@@ -69,7 +69,9 @@ tags:
 
 ## 第一块：`<!DOCTYPE html>`——通关密语
 
-<pre><code class="language-html">&lt;!DOCTYPE html&gt;</code></pre>
+```html
+<!DOCTYPE html>
+```
 
 这行代码永远在文件的第一行。它甚至不算是一个真正的标签，更像是一句对浏览器说的 **“通关密语”**。
 
@@ -79,18 +81,22 @@ tags:
 
 ## 第二块：`<html>`——最大的外包装盒
 
-<pre><code class="language-html">&lt;html lang="zh-CN"&gt;
+```html
+<html lang="zh-CN">
 ...
-&lt;/html&gt;</code></pre>
+</html>
+```
 
 这是整个网页的“根”。它把你所有的代码都包裹在里面。
 后面的 `lang="zh-CN"` 意思是：“这个网页的主要语言是中文（简体）”。这对搜索引擎（比如百度、谷歌）和屏幕阅读器非常重要，它们会根据这个属性决定用什么语言来朗读页面。
 
 #### 第三块：`<head>`——后台准备区
 
-<pre><code class="language-html">&lt;head&gt;
+```html
+<head>
   ...
-&lt;/head&gt;</code></pre>
+</head>
+```
 
 `<head>` 里的东西，**用户在页面上是绝对看不见的**。它就像快递箱上的“发货单”和“说明书”，是专门给浏览器和搜索引擎读的。这里面最核心的有三样：
 
@@ -102,15 +108,19 @@ tags:
 
 **3. `<meta name="viewport" ...>`——手机适配的开关**
 
-<pre><code class="language-html">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code></pre>
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
 
 如果不加这行，手机浏览器为了让整个电脑版网页显示全，会强行把页面缩小，字就会变得像蚂蚁一样小。这行代码就是告诉手机：“别自作主张，网页的宽度（width）请等于设备的屏幕宽度（device-width），不要瞎缩放。”
 
 ## 第四块：`<body>`——前台展示区
 
-<pre><code class="language-html">&lt;body&gt;
+```html
+<body>
   ...
-&lt;/body&gt;</code></pre>
+</body>
+```
 
 这里是你的“主战场”。你要写的标题、段落、图片、按钮，统统都要塞进这里。用户能在屏幕上看到的所有东西，全在这一块。
 
@@ -127,17 +137,19 @@ VS Code 提供了一个神奇快捷键：
 
 VS Code 会瞬间帮你把标准的骨架写好：
 
-<pre><code class="language-html">&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-  &lt;meta charset="UTF-8"&gt;
-  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-  &lt;title&gt;Document&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
   
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
+</body>
+</html>
+```
 
 你只需要改一下语言和标题，就可以在 `<body>` 里开工了。
 
