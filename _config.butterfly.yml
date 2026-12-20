@@ -561,6 +561,26 @@ tag_cards:
       name: "错题本"
       description: "我的数学错题本..."
       img: "/img/tag-mistake.jpg"
+    web:
+      name: "Web 开发"
+      description: "从浏览器开始，一步步搭起你的第一个网页。HTML 结构、CSS 样式、布局与响应式，都在这里。"
+      img: "/img/tags/tag-web.png"
+    tutorial:
+      name: "系列教程"
+      description: "连载中的 Web 开发系列教程，一节一个小目标，从入门一路走到入土。"
+      img: "/img/tags/tag-tutorial.png"
+    html:
+      name: "HTML"
+      description: "标签、语义与页面骨架。让每一块内容都说清楚自己是什么，写出结构良好的网页。"
+      img: "/img/tags/tag-html.png"
+    css:
+      name: "CSS"
+      description: "从颜色、字体、盒模型到 Flex 与 Grid 布局，给页面穿上得体又好看的衣服。"
+      img: "/img/tags/tag-css.png"
+    contents:
+      name: "目录索引"
+      description: "所有章节的导航与入口，按部就班，从这里找到你想看的那一节。"
+      img: "/img/tags/tag-contents.png"
     # javascript:
     #   name: "JavaScript"
     #   description: "JavaScript programming language"

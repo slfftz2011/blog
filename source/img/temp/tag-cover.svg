@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 630" width="1100" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#a5d8ff" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="630" fill="url(#bg)" />
+  <rect width="1100" height="630" fill="url(#grid)" />
+  <circle cx="960" cy="120" r="240" fill="#2B88D8" opacity="0.07" />
+  <circle cx="140" cy="560" r="190" fill="#f59e0b" opacity="0.04" />
+
+  <!-- 大号标签图标（# 井号） -->
+  <g transform="translate(760, 120)" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="14" stroke-linecap="round">
+    <line x1="90" y1="20" x2="30" y2="340" />
+    <line x1="250" y1="20" x2="190" y2="340" />
+    <line x1="10" y1="130" x2="280" y2="130" />
+    <line x1="0" y1="240" x2="270" y2="240" />
+  </g>
+
+  <!-- 左侧文字区 -->
+  <g transform="translate(70, 150)">
+    <text x="0" y="0" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" font-weight="500" fill="#a5d8ff" letter-spacing="3">
+      TAG · 标签
+    </text>
+
+    <text x="0" y="130" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="90" font-weight="800" fill="url(#titleGrad)" letter-spacing="2">
+      web
+    </text>
+
+    <text x="0" y="196" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="34" font-weight="600" fill="#ffffff" opacity="0.7" letter-spacing="1">
+      Web 开发
+    </text>
+
+    <line x1="0" y1="232" x2="440" y2="232" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" />
+
+    <text x="0" y="278" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="20" fill="#ffffff" opacity="0.45" letter-spacing="0.5">
+      Web 开发系列教程 · 从入门到入土
+    </text>
+  </g>
+
+  <!-- 底部信息条 -->
+  <g transform="translate(70, 570)">
+    <line x1="0" y1="0" x2="960" y2="0" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+    <text x="0" y="30" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="13" fill="#ffffff" opacity="0.35" letter-spacing="1">
+      WEB 开发系列教程 · 标签
+    </text>
+    <text x="960" y="30" text-anchor="end" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK SC', sans-serif" font-size="13" fill="#ffffff" opacity="0.25">
+      slfftz2011.github.io/blog
+    </text>
+  </g>
+</svg>

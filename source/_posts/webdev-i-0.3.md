@@ -8,6 +8,7 @@ tags:
     - html
     - css
     - contents
+postDesc: 学习方法：多查多用，别死记硬背。用 Live Server 告别手动刷新，遇到不会的先去 MDN 查、在 Console 里试，把「改→看→查→再改」变成肌肉记忆。练的是找答案的能力，不是背语法。
 cover: /img/dev/i/web-0.3-cover.png
 ---
 

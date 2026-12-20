@@ -7,6 +7,7 @@ tags:
     - html
     - css
     - contents
+postDesc: 第一章：HTML——结构、语义与常用标签。本章目标：写出完整无乱码的 HTML 骨架，正确使用常用标签，理解语义化，独立完成一篇结构清晰的文章页，并用 DevTools 自查。
 cover: /img/dev/i/web-1-cover.png
 ---
 

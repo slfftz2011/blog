@@ -7,6 +7,7 @@ tags:
     - html
     - css
     - contents
+postDesc: 工具与环境准备。把浏览器、VS Code、Live Server 装好，跑起第一个 index.html，认识开发者工具的 Elements、Console 与 Styles 面板。从这一节起，你有了自己的试验场。
 cover: /img/dev/i/web-0.2-cover.png
 ---
 

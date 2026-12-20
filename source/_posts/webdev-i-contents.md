@@ -7,6 +7,7 @@ tags:
     - html
     - css
     - contents
+postDesc: Web 开发系列教程第一部「页面结构与样式基础」的完整目录：从第零章的环境、方法与 AI 协作，到第一章 HTML 的结构、语义与常用标签，每节都标明目标与产出，按节奏一步步来。
 cover: /img/dev/i/web-contents-cover.png
 ---
 

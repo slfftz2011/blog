@@ -7,6 +7,7 @@ tags:
     - html
     - css
     - contents
+postDesc: 一个 HTML 文件里到底有什么？拆开四块拼图：DOCTYPE、html、head、body，认识 charset、title、viewport。用拆快递的比喻讲清为什么这么啰嗦，顺便牵出怪异模式这段历史。
 cover: /img/dev/i/web-1.1-cover.png
 ---
 
