@@ -1,0 +1,205 @@
+// 书架页：按分类分区，series 渲染成书
+#bookshelf
+  max-width: 1200px
+  margin: 0 auto
+  padding: 10px 20px 40px
+
+.shelf-section
+  margin-bottom: 45px
+
+.shelf-section-title
+  display: flex
+  align-items: center
+  gap: 10px
+  font-size: 1.5em
+  font-weight: 700
+  color: var(--font-color)
+  padding-bottom: 12px
+  margin-bottom: 20px
+  border-bottom: 2px solid var(--theme-color)
+
+  i
+    color: var(--theme-color)
+
+  .shelf-section-count
+    margin-left: auto
+    font-size: 0.6em
+    font-weight: 500
+    color: var(--text-muted-color)
+    background: var(--card-bg)
+    border: 1px solid var(--border-color)
+    padding: 3px 12px
+    border-radius: 12px
+
+//- 一层书架：书籍横向排列
+.shelf-shelf
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr))
+  gap: 22px
+
+.shelf-book
+  display: flex
+  gap: 16px
+  background: var(--card-bg)
+  border: 1px solid var(--border-color)
+  border-radius: 12px
+  padding: 16px
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06)
+  transition: transform 0.3s ease, box-shadow 0.3s ease
+
+  &:hover
+    transform: translateY(-4px)
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12)
+
+//- 封面 / 书脊
+.shelf-book-cover
+  flex: 0 0 96px
+  width: 96px
+  height: 140px
+  border-radius: 6px
+  overflow: hidden
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.25)
+
+  img
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+.shelf-spine
+  position: relative
+  width: 100%
+  height: 100%
+  display: flex
+  flex-direction: column
+  align-items: center
+  justify-content: center
+  gap: 12px
+  background: linear-gradient(150deg, #0d1117 0%, #1f6f8b 100%)
+  color: #fff
+
+  &:before
+    content: ''
+    position: absolute
+    left: 8px
+    top: 0
+    bottom: 0
+    width: 3px
+    background: rgba(255,255,255,0.25)
+
+  .shelf-spine-text
+    font-size: 1.05em
+    font-weight: 800
+    letter-spacing: 1px
+    writing-mode: vertical-rl
+    text-orientation: upright
+    max-height: 90px
+    overflow: hidden
+
+  .shelf-spine-mark
+    font-size: 0.55em
+    letter-spacing: 2px
+    opacity: 0.6
+
+.shelf-book-info
+  flex: 1
+  min-width: 0
+
+.shelf-book-title
+  margin: 0 0 4px 0
+  font-size: 1.2em
+  font-weight: 700
+  color: var(--font-color)
+
+.shelf-book-meta
+  font-size: 0.82em
+  color: var(--text-muted-color)
+  margin-bottom: 10px
+
+.shelf-book-chapters
+  margin: 0
+  padding-left: 20px
+  font-size: 0.9em
+
+  li
+    margin: 3px 0
+    line-height: 1.4
+
+    a
+      color: var(--font-color)
+      text-decoration: none
+      transition: color 0.2s ease
+
+      &:hover
+        color: var(--theme-color)
+
+//- 无系列的散篇
+.shelf-loose
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr))
+  gap: 16px
+  margin-top: 18px
+
+.shelf-loose-card
+  display: flex
+  gap: 12px
+  align-items: center
+  background: var(--card-bg)
+  border: 1px solid var(--border-color)
+  border-radius: 10px
+  padding: 12px
+  transition: border-color 0.2s ease
+
+  &:hover
+    border-color: var(--theme-color)
+
+.shelf-loose-cover
+  flex: 0 0 60px
+  width: 60px
+  height: 60px
+  border-radius: 8px
+  overflow: hidden
+  display: flex
+  align-items: center
+  justify-content: center
+  background: var(--theme-color)
+  color: #fff
+  font-size: 1.4em
+
+  img
+    width: 100%
+    height: 100%
+    object-fit: cover
+
+.shelf-loose-info
+  min-width: 0
+
+.shelf-loose-title
+  margin: 0 0 4px 0
+  font-size: 1em
+  font-weight: 600
+
+  a
+    color: var(--font-color)
+    text-decoration: none
+
+    &:hover
+      color: var(--theme-color)
+
+.shelf-loose-meta
+  font-size: 0.78em
+  color: var(--text-muted-color)
+
+.shelf-empty
+  text-align: center
+  padding: 60px 20px
+  color: var(--text-muted-color)
+
+@media (max-width: 768px)
+  #bookshelf
+    padding: 10px 14px 30px
+
+  .shelf-shelf
+    grid-template-columns: 1fr
+
+  .shelf-loose
+    grid-template-columns: 1fr

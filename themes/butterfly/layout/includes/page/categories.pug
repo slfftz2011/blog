@@ -1,1 +1,69 @@
-.category-lists!= list_categories()
+//- 书架页：按分类分区，同一 series 渲染成一本书
+//- 系列封面：在系列任一文章 frontmatter 里设置 seriesCover: /img/xxx.png，未设置则用渐变书脊占位
+
+- var allPosts = site.posts.toArray()
+- var cats = site.categories.toArray().sort(function(a, b) { return b.posts.length - a.posts.length })
+
+#bookshelf
+
+  if cats.length
+    each cat in cats
+      - var catPosts = cat.posts.toArray().sort(function(a, b) { return a.date - b.date })
+      //- 按 series 分组，同时收集无 series 的散篇
+      - var seriesMap = {}
+      - var loosePosts = []
+      - catPosts.forEach(function(post) {
+        - if (post.series) {
+        -   if (!seriesMap[post.series]) seriesMap[post.series] = []
+        -   seriesMap[post.series].push(post)
+        - } else {
+        -   loosePosts.push(post)
+        - }
+      - })
+      - var seriesNames = Object.keys(seriesMap)
+
+      section.shelf-section
+        h2.shelf-section-title
+          i.fas.fa-folder-open
+          span= cat.name
+          span.shelf-section-count= catPosts.length + ' 本'
+
+        //- 系列书籍
+        if seriesNames.length
+          .shelf-shelf
+            each name in seriesNames
+              - var bookPosts = seriesMap[name].sort(function(a, b) { return a.date - b.date })
+              - var cover = bookPosts.find(function(p) { return p.seriesCover }) 
+              - var coverUrl = cover ? url_for(cover.seriesCover) : null
+              article.shelf-book(class=coverUrl ? 'has-cover' : '')
+                .shelf-book-cover
+                  if coverUrl
+                    img(src=coverUrl, alt=name)
+                  else
+                    .shelf-spine
+                      span.shelf-spine-text= name
+                      span.shelf-spine-mark WEB
+                .shelf-book-info
+                  h3.shelf-book-title= name
+                  .shelf-book-meta= bookPosts.length + ' 篇 · 系列'
+                  ol.shelf-book-chapters
+                    each post in bookPosts
+                      li
+                        a(href=url_for(post.path))= post.title
+
+        //- 无系列的散篇
+        if loosePosts.length
+          .shelf-loose
+            each post in loosePosts
+              article.shelf-loose-card
+                .shelf-loose-cover
+                  if post.cover
+                    img(src=url_for(post.cover), alt=post.title)
+                  else
+                    i.fas.fa-file-alt
+                .shelf-loose-info
+                  h3.shelf-loose-title
+                    a(href=url_for(post.path))= post.title
+                  .shelf-loose-meta= date(post.date, 'YYYY-MM-DD')
+  else
+    .shelf-empty 书架上还没有书，去写第一篇文章吧。

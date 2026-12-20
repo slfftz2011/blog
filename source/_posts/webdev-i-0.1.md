@@ -6,9 +6,10 @@ tags:
     - tutorial
     - html
     - css
-    - contents
 postDesc: 为什么学 HTML/CSS？这一节不教语法，只做三件事：讲清前端三件套的分工，划出静态开发的地盘，摊开整个系列的地图。先知道自己学的东西能干什么、不能干什么，再动手。
 cover: /img/dev/i/web-0.1-cover.png
+categories: Web 教程
+series: web-i
 ---
 
 <div align=center>

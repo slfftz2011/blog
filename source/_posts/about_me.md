@@ -2,6 +2,7 @@
 title: 关于我，和本站
 date: 2026-10-24 18:40
 tags: about
+categories: 生活随笔
 ---
 
 # 关于我，和本站

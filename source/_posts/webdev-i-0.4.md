@@ -6,9 +6,10 @@ tags:
     - tutorial
     - html
     - css
-    - contents
 postDesc: 高效利用 AI 做静态开发。重点不是 AI 有多强，而是怎么把它当助力而不是拐杖：让它解释、报错、生成示例，但别让它替你写、替你查、替你判断。把底层能力练在自己身上。
 cover: /img/dev/i/web-0.4-cover.png
+categories: Web 教程
+series: web-i
 ---
 
 <div align=center>

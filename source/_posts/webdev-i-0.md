@@ -6,9 +6,10 @@ tags:
     - tutorial
     - html
     - css
-    - contents
 postDesc: 第零章：开始之前。正式写代码前，先把环境、方法和协作方式准备好——浏览器与编辑器的选择、学习路径、以及怎样把 AI 当成助教而不是枪手。磨刀不误砍柴工。
 cover: /img/dev/i/web-0-cover.png
+categories: Web 教程
+series: web-i
 ---
 
 <div align=center>

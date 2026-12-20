@@ -4,6 +4,7 @@ date: 2025-12-31 15:50
 tags: mistake
 cover: /img/tag-mistake.jpg
 mathjax: true
+categories: 数学整理
 ---
 
 *第 2 周的数学错题整理...*

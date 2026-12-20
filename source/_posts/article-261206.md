@@ -2,6 +2,7 @@
 title: 议论文写作 - 1
 date: 2026-12-06 13:19:10
 tags: article
+categories: 生活随笔
 ---
 
 > notes:

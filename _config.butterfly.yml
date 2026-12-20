@@ -14,7 +14,7 @@ menu:
   首页: / || fas fa-home
   归档: /archives/ || fas fa-archive
   标签: /tags/ || fas fa-tags
-  目录: /categories/ || fas fa-folder-open
+  书架: /categories/ || fas fa-book-open
   清单||fas fa-list:
     音乐: /music/ || fas fa-music
     影视: /movies/ || fas fa-video
