@@ -51,7 +51,7 @@ cover: /img/dev/i/web-contents-cover.png
 
 <div align=center>
   <h1>目录</h1>
-  <p>（持续补全中，先把第零章摆出来）</p>
+  <p>（持续补全中，目前更新至第一章）</p>
 </div>
 
 ## {% post_link webdev-i-0 第零章：开始之前——环境、方法与 AI 协作 %}
@@ -63,6 +63,12 @@ cover: /img/dev/i/web-contents-cover.png
 - **{% post_link webdev-i-0.3 0.3 学习方法：多查多用，别死记硬背 %}**
 
 - **{% post_link webdev-i-0.4 0.4 高效利用 AI 做静态开发 %}**
+
+## {% post_link webdev-i-1 第一章：HTML——结构、语义与常用标签 %}
+
+- **{% post_link webdev-i-1.1 1.1 一个 HTML 文件里到底有什么 %}**
+
+- **{% post_link webdev-i-1.2 1.2 标题、段落与文本标签 %}**
 
 [^1]: 中国数字经济规模及贡献率相关报道. https://wxb.xzdw.gov.cn/wlcb/cbgz/202411/t20241118_526473.html
 [^2]: 联合国新闻：数字系统与社会依赖相关报道. https://news.un.org/es/story/2026/05/1541416#1
