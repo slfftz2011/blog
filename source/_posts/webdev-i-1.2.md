@@ -8,6 +8,7 @@ tags:
     - css
     - contents
 postDesc: HTML 不负责好看，只负责说清楚每块内容是什么。本节学习标题、段落与文本标签：用标题搭出层级分明的骨架，用段落、换行、分割线组织正文，用强调、代码、引用给文字加上语义。先说清「是什么」，长什么样留给后面的 CSS。
+cover: /img/dev/i/web-1.2-cover.png
 ---
 
 <div align=center>

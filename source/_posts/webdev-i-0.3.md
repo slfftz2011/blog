@@ -8,6 +8,7 @@ tags:
     - html
     - css
     - contents
+cover: /img/dev/i/web-0.3-cover.png
 ---
 
 <div align=center>
